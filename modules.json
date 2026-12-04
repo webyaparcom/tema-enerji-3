@@ -151,7 +151,7 @@
       "id": "tp5jo4",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
@@ -531,7 +531,7 @@
       "name": "Değer Dergi — serif başlık, sütunlu metin, bas harf",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -714,7 +714,7 @@
       "local": "body",
       "desing": {
         "img": "enerji-3-sarj.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Mavi Güneş Enerji",
@@ -1785,7 +1785,7 @@
       "name": "Sayfa Minimal — kenar çizgili başlık, metin sonu bağlantılar",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "ikon-ustte-yuvarlak",
         "height": "200",
         "opacity": "0.5",
@@ -2003,7 +2003,8 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "logoH": "44px"
+        "logoH": "44px",
+        "logoimg": ""
       },
       "data": [],
       "id": "p2eutx",
@@ -2413,7 +2414,8 @@
           "tr": "Sonraki adım",
           "en": "Next step",
           "ar": "الخطوة التالية"
-        }
+        },
+        "stil": "kartli"
       },
       "data": [
         {
@@ -2657,7 +2659,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Üretim ve geri ödeme tahminleri çatı yönü, gölgelenme ve tüketim gibi varsayımlara dayanır; garanti değildir.",
+          "en": "Production and payback estimates rest on assumptions such as roof orientation, shading and consumption; they are not guarantees.",
+          "ar": "تعتمد تقديرات الإنتاج والاسترداد على افتراضات مثل اتجاه السقف والتظليل والاستهلاك؛ وهي ليست ضمانات."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "belgelerimiz",
         "number": "903420000000",
